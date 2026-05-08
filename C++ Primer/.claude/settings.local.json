@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip list *)",
+      "Bash(pip install *)",
+      "Bash(python3 *)",
+      "Bash(pdftotext -f 1 -l 30 \"C:\\\\Users\\\\13240\\\\Desktop\\\\学习文件夹\\\\C++ Primer\\\\C++Primer中文版第5版.pdf\" /tmp/cpp_primer_toc.txt)",
+      "Read(//tmp/**)",
+      "Bash(pdftotext -layout \"C:\\\\Users\\\\13240\\\\Desktop\\\\学习文件夹\\\\C++ Primer\\\\C++Primer中文版第5版.pdf\" /tmp/cpp_layout.txt)"
+    ]
+  }
+}

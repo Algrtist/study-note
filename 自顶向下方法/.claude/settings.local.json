@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pdftotext -layout \"C:\\\\Users\\\\13240\\\\Desktop\\\\学习文件夹\\\\自顶向下方法\\\\763587 计算机网络自顶向下方法第8版.pdf\" \"C:\\\\Users\\\\13240\\\\Desktop\\\\学习文件夹\\\\自顶向下方法\\\\temp_full.txt\")",
+      "Bash(python *)",
+      "Bash(where wireshark *)",
+      "Bash(where tshark *)",
+      "Bash(netsh interface *)",
+      "Bash(winget search *)",
+      "Bash(pdftotext -layout \"C:\\\\Users\\\\13240\\\\Desktop\\\\学习文件夹\\\\自顶向下方法\\\\socket\\\\Programming_Assignments\\\\WebServer.pdf\" \"C:\\\\Users\\\\13240\\\\Desktop\\\\学习文件夹\\\\自顶向下方法\\\\socket\\\\Programming_Assignments\\\\WebServer.txt\")"
+    ]
+  }
+}
