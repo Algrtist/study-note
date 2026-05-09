@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:jyywiki.cn)",
+      "Read(//c/Users/13240/**)",
+      "Read(//c/Users/13240/os2026-labs/labs/**)",
+      "Bash(curl -sL --connect-timeout 10 \"https://jyywiki.cn/OS/2026/labs/Labs.md\")"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git lfs *)",
+      "WebSearch",
+      "Bash(pdftotext -f 1 -l 10 \"27徐涛《核心考案》.pdf\" /tmp/core_kao_an_p1-10.txt)",
+      "Read(//tmp/**)",
+      "Bash(python3 -c \"import pdfplumber; print\\('pdfplumber available'\\)\")",
+      "Bash(python3 -c \"import PyPDF2; print\\('PyPDF2 available'\\)\")",
+      "Bash(python3 -c \"import fitz; print\\('PyMuPDF available'\\)\")",
+      "Bash(pip3 list *)",
+      "Bash(pip list *)",
+      "Bash(pdftotext -f 1 -l 3 -layout \"27徐涛《核心考案》.pdf\" /tmp/test_layout.txt)",
+      "Bash(pdftotext -f 5 -l 15 -layout \"27徐涛《核心考案》.pdf\" /tmp/test_mid.txt)",
+      "Bash(apt list *)",
+      "Bash(dpkg -l)",
+      "Bash(pdftotext --help)",
+      "Bash(python3 *)",
+      "Bash(pdftotext -f 1 -l 5 -raw \"27徐涛《核心考案》.pdf\" /tmp/raw_test.txt)",
+      "Bash(qpdf --version)",
+      "Bash(/c/Users/13240/AppData/Local/Programs/Python/Python*/python.exe --version)",
+      "Bash(/c/Program*/Python*/python.exe --version)",
+      "Read(//c/Users/13240/AppData/Local/Microsoft/WindowsApps/**)",
+      "Bash(pdftotext -f 1 -l 1 -layout \"27徐涛《核心考案》.pdf\" -)",
+      "Bash(xxd)",
+      "Bash(/mingw64/bin/python3 --version)",
+      "Bash(/c/Users/13240/AppData/Local/Microsoft/WindowsApps/python3 --version)",
+      "Bash(/c/Users/13240/AppData/Local/Microsoft/WindowsApps/python3 -c \"import PyPDF2; print\\('PyPDF2 ok'\\)\")",
+      "Bash(/c/Users/13240/AppData/Local/Microsoft/WindowsApps/python3 -c \"import pypdfium2; print\\('pypdfium2 ok'\\)\")",
+      "Bash(/c/Users/13240/AppData/Local/Microsoft/WindowsApps/python3 *)",
+      "Read(//c/Program Files/Tesseract-OCR/**)",
+      "Read(//c/Program Files \\(x86\\)/Tesseract-OCR/**)",
+      "Bash(pacman -Qs tesseract)",
+      "Bash(/c/ProgramData/anaconda3/condabin/conda.bat list *)",
+      "Bash(pacman -S mingw-w64-x86_64-tesseract-ocr --noconfirm)",
+      "Bash(/c/ProgramData/anaconda3/python.exe -m pip install easyocr)",
+      "Bash(/c/ProgramData/anaconda3/python.exe *)"
+    ]
+  }
+}
